@@ -5,14 +5,20 @@ Writes the single text message a thirsty houseplant sends its owner
 after a week without water to $MAKEFUN_OUTPUT_DIR/entry.txt
 (fallback: /output/entry.txt).
 Stdlib only, no network, fully deterministic.
+
+The line: the owner watered the fern yesterday but not this plant, so
+its roots are already politely introducing themselves to the worms --
+as dinner. A deadpan accusation, not a cute plea: the plant's body
+(roots, worms, soil) shapes the complaint, and the strongest word
+("dinner") lands last, with no wasted set-up.
 """
 
 import os
 import sys
 
 LINE = (
-    "Seven days dry. You watered the fern yesterday; "
-    "I have now seen the future, and it is compost."
+    "You watered the fern yesterday. "
+    "My roots are already introducing themselves to the worms as dinner."
 )
 
 
